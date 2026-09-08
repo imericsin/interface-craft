@@ -1,0 +1,26 @@
+{
+  "name": "interface-craft",
+  "version": "1.0.0",
+  "description": "Claude Code skills for UI/UX design and component generation",
+  "type": "module",
+  "bin": {
+    "interface-craft": "bin/install.mjs"
+  },
+  "files": [
+    "bin",
+    "visual-foundations-ui"
+  ],
+  "author": "Eric Sin",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/imericsin/interface-craft.git"
+  },
+  "keywords": [
+    "claude-code",
+    "claude",
+    "skills",
+    "ui",
+    "design"
+  ]
+}

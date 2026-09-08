@@ -15,10 +15,42 @@ for UI/UX design and component generation.
   revision-triggered feedback loop that learns designer-specific preferences
   into [`preferences.md`](visual-foundations-ui/reference/preferences.md).
 
-## Usage
+## Install
 
-Clone into a project's `.claude/skills/` directory (or your global
-`~/.claude/skills/`) to make a skill available:
+The fastest way — no install step, just run it in your project:
+
+```bash
+npx interface-craft
+```
+
+This copies every skill in this repo into `./.claude/skills/`. To install
+into your global `~/.claude/skills/` instead (available across all
+projects):
+
+```bash
+npx interface-craft --global
+```
+
+To install a specific skill only:
+
+```bash
+npx interface-craft visual-foundations-ui
+```
+
+If a skill of the same name is already installed, it's skipped by default —
+pass `--force` to overwrite it with the version from this repo.
+
+### As a dev dependency
+
+If you'd rather pin a version and re-run the install as part of your own
+project's setup:
+
+```bash
+npm install --save-dev interface-craft
+npx interface-craft
+```
+
+### Manual clone
 
 ```bash
 git clone https://github.com/imericsin/interface-craft.git
